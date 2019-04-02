@@ -19,7 +19,7 @@ Modules, CustomViews, Segues and etc. declared and implemented in **Presentation
    * [Presentation Layer](#presentation-layer)
        * [Generamba installation and setup](#generamba-installation-and-setup)
        * [Module configuration](#module-configuration)
-   * [Modele Layer](#modele-layer)
+   * [Model Layer](#model-layer)
    * [.gitignore](#gitignore)
 
 # Installation
